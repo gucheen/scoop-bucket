@@ -1,19 +1,19 @@
 {
-    "version": "0.2.0",
+    "version": "0.3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gucheen/project-commands/releases/download/v0.2.0/pc_0.2.0_windows_amd64.zip",
+            "url": "https://github.com/gucheen/project-commands/releases/download/v0.3.0/pc_0.3.0_windows_amd64.zip",
             "bin": [
                 "pc.exe"
             ],
-            "hash": "d7bc0ba5d7b1ad66fdc75ad8f3cc8b0290543ecbb84fae31544720f83cecba9a"
+            "hash": "5885880f353e55f65ffcf32b81850d7ee6b298ceb799936e43981e3006dc73b1"
         },
         "arm64": {
-            "url": "https://github.com/gucheen/project-commands/releases/download/v0.2.0/pc_0.2.0_windows_arm64.zip",
+            "url": "https://github.com/gucheen/project-commands/releases/download/v0.3.0/pc_0.3.0_windows_arm64.zip",
             "bin": [
                 "pc.exe"
             ],
-            "hash": "bdc53dcc197bc59941cf6787060a41a78eca5796bdfdfe2dde42f3522d275eda"
+            "hash": "061e3c8e52b30314ab05ee608f561b443b69310de6fadcd14143238af3da6c48"
         }
     },
     "homepage": "https://github.com/gucheen/project-commands",
